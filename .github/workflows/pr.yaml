@@ -15,10 +15,10 @@ jobs:
         name: Scan for Secrets
         runs-on: ubuntu-latest
         steps:
-          - uses: actions/checkout@v3
+          - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
             with:
               fetch-depth: 0
-          - uses: gitleaks/gitleaks-action@v2
+          - uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2.3.9
             env:
               GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
               GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE}}
